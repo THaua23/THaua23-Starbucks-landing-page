@@ -9,6 +9,7 @@ body{
     max-width: 1400px;
 }
 .logo{
+    background: #fff;
     width: 75px;
 }
 .conteudo{
@@ -130,4 +131,5 @@ button:hover{
     .circulo{
         display: none;
     }
+
 }
